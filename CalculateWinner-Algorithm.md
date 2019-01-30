@@ -1,0 +1,1 @@
+Save the last step position of the player as (i, j). Then judging whether it forms 5 stones horizontally, vertically, diagonally or cross-diagonally respectively. This check should also consider the boundary problems.
